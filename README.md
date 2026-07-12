@@ -1,11 +1,9 @@
-## Hey, I'm Erdeniz 👋
+# Hey, I'm Erdeniz 👋
 
-Product Engineer at [Optifeed](https://optifeed.com) — building AI-powered products that solve real operational problems.
+I'm a Product Manager and Product Engineer.
 
-Currently focused on: **logistics tech · B2B SaaS · AI-native workflows**
+I talk to customers, decide what to build, turn product decisions into clear plans, and lead development with engineers through launch and go-to-market.
 
----
-
-### Find me
-
-🌐 [portfolio](https://erdeniztunc.com)
+- [Selected work](https://erdeniztunc.com/work)
+- [Writing](https://erdeniztunc.com/writing)
+- [Contact](https://erdeniztunc.com/contact)
